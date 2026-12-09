@@ -71,7 +71,7 @@ The camera, hand detection and classification each run on their own thread, and 
 Windows, Python 3.11 or 3.12 (MediaPipe has no wheels for newer versions yet).
 
 ```powershell
-git clone https://github.com/<your-username>/aggie-source-quick-classifier.git
+git clone https://github.com/demichaelmorgan05/aggie-source-quick-classifier.git
 cd aggie-source-quick-classifier
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
