@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Model weights and caches: large, downloaded or rebuilt on first run
+models/*
+!models/.gitkeep
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Photos (training, corrections, detector captures): kept local
+data/train/*/
+data/corrections/*/
+data/detector/
+
+# Runtime output
+backups/*
+!backups/.gitkeep
+logs/
+*.tmp.xlsx
+
+# Real pantry counts stay off GitHub (demo_pantry_counts.xlsx is made-up data)
+pantry_counts.xlsx
+sample_pantry_workbook.xlsx
+
+# Windows shortcuts point at local paths (rebuild with make_shortcuts.ps1)
+*.lnk
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

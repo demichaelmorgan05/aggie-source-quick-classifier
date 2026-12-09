@@ -1,0 +1,30 @@
+# Core — needed for every phase (spreadsheet, keyboard controls, undo, logging)
+openpyxl>=3.1
+
+# Needed from Phase 4 onward (webcam feed + UI) and for the mock classifier
+opencv-python>=4.8
+numpy>=1.24
+
+# Logo on the Pantry Home screen (home_menu.py)
+Pillow>=10.0
+
+# Hand tracking for the dynamic held-object ROI (hand_tracker.py).
+# Optional: if it isn't installed, the ROI falls back to the old fixed
+# centre box and everything else keeps working.
+mediapipe>=0.10
+
+# Optional, only if you enable Option B held-object detection
+# (roi_selector.YoloObjectDetector, app.py --yolo):
+# ultralytics>=8.0
+
+# Needed only from Phase 6 onward (real trained classifier + train_classifier.py).
+# Not required for Phases 1-5 — the app automatically falls back to
+# MockClassifier if these aren't installed.
+torch>=2.1
+torchvision>=0.16
+
+# Item identification (clip_classifier.py). Free, open-weight models;
+# the chosen model (SigLIP2 B/16) downloads once (~1.5 GB) on first run,
+# then works offline. transformers is needed for SigLIP's tokenizer.
+open_clip_torch>=3.0
+transformers>=4.40
